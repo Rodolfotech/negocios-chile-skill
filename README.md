@@ -9,7 +9,17 @@ Un asistente estratégico de negocios con foco en Chile y proyección internacio
 
 ## Instalación
 
-### Para un proyecto específico
+### Con un comando (recomendado)
+
+Desde la carpeta del repo, instala en el proyecto que indiques:
+
+```bash
+./scripts/install.sh /ruta/a/tu/proyecto
+```
+
+Para todos tus proyectos, usa `--global` (instala en `~/.claude`). Si ya existen archivos, no los reemplaza salvo que agregues `--force`.
+
+### Para un proyecto específico (manual)
 
 Copia la carpeta `.claude/` dentro de la raíz del proyecto donde usas Claude Code:
 
